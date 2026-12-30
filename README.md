@@ -250,3 +250,7 @@ it does not change your real card).
 - Results are cached in your browser for 5 minutes to ease rate limits
 - Only public commit activity is visible
 - Activity data covers the last ~90 days of public events
+
+## Licence
+
+Copyright (c) 2026 Cludes. All rights reserved. This project is not open source: you may embed cards and host your own non-commercial instance as described above if you keep the credit and link back here, but you may not otherwise copy, rebrand or reuse it without written permission. Third-party material stays under its owners' terms. See [LICENSE](LICENSE) for the full terms.
